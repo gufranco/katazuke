@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.1.1](https://github.com/gufranco/katazuke/compare/v1.1.0...v1.1.1) (2026-12-17)
+
+### Bug Fixes
+
+* **deps:** bump cross-spawn and semver ([8afa5c1](https://github.com/gufranco/katazuke/commit/8afa5c1f5eb8767c080e1145b02e2f27ec87b1c4))
+
 # [1.1.0](https://github.com/gufranco/katazuke/compare/v1.0.1...v1.1.0) (2026-11-05)
 
 
